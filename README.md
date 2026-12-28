@@ -121,4 +121,4 @@ Olist, *Brazilian E-Commerce Public Dataset*, Kaggle, licensed CC BY-NC-SA 4.0. 
 
 ## Author
 
-Sagar Malagave
+Sagar Malgave
